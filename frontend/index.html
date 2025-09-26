@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>API Demo</title>
+</head>
+<body>
+  <h1>Auth</h1>
+  <div id="auth">
+    <h2>Register</h2>
+    <form id="registerForm">
+      <input name="name" placeholder="name" required />
+      <input name="email" placeholder="email" type="email" required />
+      <input name="password" placeholder="password" type="password" required />
+      <button>Register</button>
+    </form>
+
+    <h2>Login</h2>
+    <form id="loginForm">
+      <input name="email" placeholder="email" type="email" required />
+      <input name="password" placeholder="password" type="password" required />
+      <button>Login</button>
+    </form>
+  </div>
+
+  <hr />
+
+  <div id="dashboard" style="display:none;">
+    <h2>Tasks</h2>
+    <form id="taskForm">
+      <input name="title" placeholder="title" required />
+      <input name="description" placeholder="description" />
+      <button>Create</button>
+    </form>
+    <ul id="tasks"></ul>
+    <button id="logoutBtn">Logout</button>
+  </div>
+
+  <div id="messages"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
